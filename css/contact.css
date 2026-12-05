@@ -4,34 +4,18 @@
     padding-bottom: 60px !important;
 }
 
-/* Section label */
-/* .contact .section-label {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    color: #b8b8b8;
-    margin-bottom: 35px;
-} */
-
-/* .contact .section-label span {
-    display: inline-block;
-    width: 35px;
-    height: 1px;
-    background: #f5c542;
-} */
-
-
-/* Main content */
 .contact-content {
     max-width: 850px;
     margin: 0 auto;
     text-align: center;
 }
 
-
+.contact-content h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: #f5f7fa;
+}
 
 .contact-content h2 span {
     color: #6366f1;
@@ -39,153 +23,126 @@
 
 .contact-content p {
     max-width: 600px;
-    margin: 28px auto 0;
+    margin: 24px auto 0;
     font-size: 17px;
     line-height: 1.8;
-    color: #a9a9a9;
+    color: #969da8;
 }
 
 .contact-button {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-
     margin-top: 35px;
-    padding: 14px 25px;
-
-    border: 1px solid #f5c542;
+    padding: 14px 28px;
+    border: 1px solid #6366f1;
     border-radius: 50px;
-
+    background: #6366f1;
     color: #ffffff;
     text-decoration: none;
-
     font-size: 15px;
     font-weight: 600;
-
     transition:
-        transform 0.3s ease,
-        background-color 0.3s ease,
-        color 0.3s ease;
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        border-color 0.25s ease;
 }
 
 .contact-button span {
-    font-size: 18px;
-    transition: transform 0.3s ease;
+    font-size: 15px;
+    transition: transform 0.25s ease;
 }
 
 .contact-button:hover {
-    background: #f5c542;
-    color: #111111;
+    background: #5558e8;
+    border-color: #5558e8;
+    color: #ffffff;
     text-decoration: none;
-    transform: translateY(-3px);
+    transform: translateY(-2px);
 }
 
 .contact-button:hover span {
-    transform: translate(3px, -3px);
+    transform: translate(3px, -2px);
 }
 
 .contact-links {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 45px;
-
-    margin-top: 80px;
-    padding-top: 30px;
-
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 70px;
+    padding-top: 36px;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 50px;
+    transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.brand:hover {
+    border-color: rgba(99, 102, 241, 0.7);
+    background: rgba(99, 102, 241, 0.08);
+    transform: translateY(-2px);
 }
 
 .contact-links a {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-
-    color: #a9a9a9;
+    gap: 10px;
+    padding: 12px 24px;
+    color: #cbd5e1;
     text-decoration: none;
-
     font-size: 14px;
     font-weight: 500;
-
-    transition:
-        color 0.25s ease,
-        transform 0.25s ease;
+    transition: color 0.25s ease;
 }
 
 .contact-links a i {
     font-size: 17px;
 }
 
-.contact-links a span {
-    font-size: 15px;
+.contact-links a span i {
+    font-size: 12px;
+    color: #818cf8;
     transition: transform 0.25s ease;
 }
 
 .contact-links a:hover {
     color: #ffffff;
-    transform: translateY(-2px);
 }
 
-.contact-links a:hover span {
+.contact-links a:hover span i {
     transform: translate(2px, -2px);
 }
 
-@media (max-width: 767px) {
+.fa-linkedin-in {
+    color: #38bdf8;
+}
 
+.fa-x-twitter {
+    color: #f5f7fa;
+}
+
+@media (max-width: 767px) {
     .contact {
         padding-top: 70px !important;
         padding-bottom: 40px !important;
     }
 
-    .contact .section-label {
-        margin-bottom: 25px;
-    }
-
-    .contact-content h2 {
-        font-size: 42px;
-        letter-spacing: -1px;
-    }
-
     .contact-content p {
         font-size: 15px;
         line-height: 1.7;
-        padding: 0 15px;
-    }
-
-    .contact-button {
-        margin-top: 28px;
+        padding: 0 12px;
     }
 
     .contact-links {
-        flex-wrap: wrap;
-        gap: 20px 30px;
-        margin-top: 55px;
+        gap: 14px;
+        margin-top: 50px;
     }
-}
-.brand{
-    
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 14px 25px;
-    border: 1px solid #f5c542;
-    border-radius: 50px;
-}
-.fa-linkedin-in{
-    color: rgb(5, 124, 242);
-}
-.fa-linkedin-in:hover {
-  color: rgb(244, 244, 246);
-}
-.fa-envelope{
-    color: red;
-}
-.contact .fa-github {
-  color:  #666666 !important;
-}
-.contact .fa-github:hover {
-  color: rgb(239, 240, 245) !important;
-}
-.fa-arrow-up-right-from-square{
-    color:aliceblue;
 }

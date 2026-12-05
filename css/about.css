@@ -27,13 +27,6 @@
     color: #8f96a3;
 }
 
-.section-label::before {
-    content: "";
-    width: 28px;
-    height: 1px;
-    background: #6366f1;
-}
-
 .about-header h2 {
     margin: 0;
     line-height: 1.05;
@@ -228,13 +221,16 @@
     transform: translateY(-2px);
 }
 
-.btn-primary {
+.about-actions .btn-primary {
     color: #ffffff;
     background: #6366f1;
+    border: 1px solid #6366f1;
 }
 
-.btn-primary:hover {
+.about-actions .btn-primary:hover {
     background: #5558e8;
+    border-color: #5558e8;
+    color: #ffffff;
 }
 
 .btn-primary span {
