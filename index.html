@@ -190,7 +190,7 @@
 	<!--================================================ END OF HERO SECTION ===========================================-->
 
 	<!--================================================= About Section =================================================-->
-	<section class="about py-5 mt-5" id="about">
+	<section class="about" id="about">
 		<div class="about-container reveal">
 			<div class="about-grid">
 				<!-- Image -->
@@ -649,9 +649,16 @@
 					interesting projects, and new opportunities.
 				</p>
 
-				<a href="mailto:subramanyaks2205@gmail.com" class="contact-button">
-					Get in touch <span><i class="fa-solid fa-paper-plane"></i></span>
-				</a>
+				<div class="contact-actions">
+					<a href="mailto:subramanyaks2205@gmail.com" class="contact-button">
+						Get in touch <span><i class="fa-solid fa-paper-plane"></i></span>
+					</a>
+					<button type="button" id="copyEmailBtn" class="copy-email-button"
+						data-email="subramanyaks2205@gmail.com" aria-label="Copy email address">
+						<i class="fa-regular fa-copy" aria-hidden="true"></i>
+						<span>Copy email</span>
+					</button>
+				</div>
 			</div>
 
 			<div class="contact-links">
@@ -701,29 +708,97 @@
 		integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
 		crossorigin="anonymous"></script>
 
-	<!-- Scroll Reveal using IntersectionObserver -->
+	<!-- Scroll Reveal, Active Nav Scrollspy, Mobile Menu Auto-Close & Copy Email -->
 	<script>
 		document.addEventListener("DOMContentLoaded", function () {
+			// 1. Scroll Reveal
 			const reveals = document.querySelectorAll(".reveal");
-
 			if (!("IntersectionObserver" in window)) {
 				reveals.forEach((el) => el.classList.add("active"));
-				return;
+			} else {
+				const revealObserver = new IntersectionObserver(
+					(entries, obs) => {
+						entries.forEach((entry) => {
+							if (entry.isIntersecting) {
+								entry.target.classList.add("active");
+								obs.unobserve(entry.target);
+							}
+						});
+					},
+					{ threshold: 0.1, rootMargin: "0px 0px -60px 0px" }
+				);
+				reveals.forEach((el) => revealObserver.observe(el));
 			}
 
-			const observer = new IntersectionObserver(
-				(entries, obs) => {
-					entries.forEach((entry) => {
-						if (entry.isIntersecting) {
-							entry.target.classList.add("active");
-							obs.unobserve(entry.target);
+			// 2. Active Nav Link Highlighting (Scrollspy)
+			const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+			const sections = Array.from(navLinks)
+				.map((link) => document.querySelector(link.getAttribute("href")))
+				.filter(Boolean);
+
+			if ("IntersectionObserver" in window && sections.length) {
+				const navObserver = new IntersectionObserver(
+					(entries) => {
+						entries.forEach((entry) => {
+							if (entry.isIntersecting) {
+								const id = "#" + entry.target.id;
+								navLinks.forEach((link) => {
+									link.classList.toggle("active", link.getAttribute("href") === id);
+								});
+							}
+						});
+					},
+					{ rootMargin: "-35% 0px -55% 0px" }
+				);
+				sections.forEach((section) => navObserver.observe(section));
+			}
+
+			// 3. Auto-close mobile navbar on link click
+			const navCollapse = document.getElementById("collapsibleNavbar");
+			if (navCollapse && typeof bootstrap !== "undefined") {
+				navLinks.forEach((link) => {
+					link.addEventListener("click", () => {
+						if (navCollapse.classList.contains("show")) {
+							bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
 						}
 					});
-				},
-				{ threshold: 0.1, rootMargin: "0px 0px -60px 0px" }
-			);
+				});
+			}
 
-			reveals.forEach((el) => observer.observe(el));
+			// 4. Copy Email button
+			const copyBtn = document.getElementById("copyEmailBtn");
+			if (copyBtn) {
+				const email = copyBtn.getAttribute("data-email");
+				const icon = copyBtn.querySelector("i");
+				const label = copyBtn.querySelector("span");
+				let resetTimer = null;
+
+				copyBtn.addEventListener("click", async () => {
+					try {
+						await navigator.clipboard.writeText(email);
+					} catch {
+						const temp = document.createElement("textarea");
+						temp.value = email;
+						temp.style.position = "fixed";
+						temp.style.opacity = "0";
+						document.body.appendChild(temp);
+						temp.select();
+						document.execCommand("copy");
+						document.body.removeChild(temp);
+					}
+
+					copyBtn.classList.add("copied");
+					icon.className = "fa-solid fa-check";
+					label.textContent = "Copied!";
+
+					clearTimeout(resetTimer);
+					resetTimer = setTimeout(() => {
+						copyBtn.classList.remove("copied");
+						icon.className = "fa-regular fa-copy";
+						label.textContent = "Copy email";
+					}, 2000);
+				});
+			}
 		});
 	</script>
 </body>

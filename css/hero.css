@@ -97,8 +97,9 @@
 .hero h1 {
     margin: 0;
     max-width: 760px;
-    line-height: 0.98;
-    letter-spacing: -0.055em;
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    line-height: 1.04;
+    letter-spacing: -0.045em;
     font-weight: 750;
 }
 
@@ -378,7 +379,7 @@
     }
 
     .hero h1 {
-        font-size: 48px;
+        font-size: 2.35rem;
     }
 
     .hero-description {
