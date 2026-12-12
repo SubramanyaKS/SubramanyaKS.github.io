@@ -6,7 +6,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="Subramanya K S — Software Engineer building full-stack web applications, mobile apps, REST APIs, and open-source developer tools.">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<link rel="canonical" href="https://subramanyaks.github.io/" />
 
 	<!-- Open Graph / Facebook -->
 	<meta property="og:type" content="website" />
@@ -16,14 +16,36 @@
 	<meta property="og:image" content="https://subramanyaks.github.io/images/logo2.png" />
 
 	<!-- Twitter -->
-	<meta property="twitter:card" content="summary_large_image" />
-	<meta property="twitter:url" content="https://subramanyaks.github.io/" />
-	<meta property="twitter:title" content="Subramanya K S — Software Engineer" />
-	<meta property="twitter:description" content="Software Engineer building full-stack web applications, mobile apps, APIs, and open-source packages." />
-	<meta property="twitter:image" content="https://subramanyaks.github.io/images/subbu1.png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:url" content="https://subramanyaks.github.io/" />
+	<meta name="twitter:title" content="Subramanya K S — Software Engineer" />
+	<meta name="twitter:description" content="Software Engineer building full-stack web applications, mobile apps, APIs, and open-source packages." />
+	<meta name="twitter:image" content="https://subramanyaks.github.io/images/subbu1.png" />
 
 	<!-- Google Site Verification -->
 	<meta name="google-site-verification" content="V-_PTXbrTaOz05aKLRMJGBJE_w62SXOJ2OdcZ4TmPb4" />
+
+	<!-- Structured Data (JSON-LD) -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Subramanya K S",
+		"url": "https://subramanyaks.github.io/",
+		"image": "https://subramanyaks.github.io/images/subbu1.png",
+		"jobTitle": "Software Development Engineer",
+		"worksFor": {
+			"@type": "Organization",
+			"name": "Infosys"
+		},
+		"sameAs": [
+			"https://github.com/SubramanyaKS",
+			"https://www.linkedin.com/in/subramanya-k-s-b74a92204/",
+			"https://x.com/DeveloperSubbu",
+			"https://www.npmjs.com/~subramanyaks"
+		]
+	}
+	</script>
 
 	<!-- Preconnect & Fonts -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,9 +53,7 @@
 	<link rel="preconnect" href="https://cdnjs.cloudflare.com">
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-	<!-- Third-party CSS (loaded before custom CSS so custom styles take precedence) -->
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+	<!-- Icons -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
 	<!-- Custom CSS -->
@@ -50,18 +70,20 @@
 </head>
 
 <body>
+	<a href="#home" class="skip-link">Skip to main content</a>
+
 	<!--===================================== NavBar Section ==================================-->
-	<nav class="navbar navbar-expand-md navbar-dark">
-		<div class="container">
-			<a class="navbar-brand" href="#" aria-label="Homepage">
+	<nav class="navbar" aria-label="Primary navigation">
+		<div class="site-container navbar-inner">
+			<a class="navbar-brand" href="#home" aria-label="Homepage">
 				<i class="fas fa-laptop-code" aria-hidden="true"></i>
 			</a>
-			<button class="navbar-toggler" aria-label="Toggle navigation" aria-controls="collapsibleNavbar"
-				aria-expanded="false" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-				<span class="navbar-toggler-icon"></span>
+			<button class="navbar-toggler" id="navToggle" aria-label="Toggle navigation"
+				aria-controls="collapsibleNavbar" aria-expanded="false" type="button">
+				<i class="fa-solid fa-bars" aria-hidden="true"></i>
 			</button>
-			<div class="collapse navbar-collapse" id="collapsibleNavbar">
-				<ul class="navbar-nav ms-auto">
+			<div class="navbar-menu" id="collapsibleNavbar">
+				<ul class="navbar-nav">
 					<li class="nav-item">
 						<a class="nav-link" href="#home">HOME</a>
 					</li>
@@ -86,632 +108,643 @@
 	</nav>
 	<!--========================================= END OF NAVBAR =========================================-->
 
-	<!--================================== Main / Hero Section =================================-->
-	<section class="hero" id="home">
-		<div class="hero-container">
-			<!-- Left Content -->
-			<div class="hero-content">
-				<div class="hero-eyebrow">
-					<span class="status-dot"></span>
-					SOFTWARE ENGINEER
-				</div>
-				<h1>
-					Building practical software
-					<span>for real-world problems.</span>
-				</h1>
-				<p class="hero-description">
-					I'm <span class="hero-name">Subramanya K S</span>, a software engineer focused on
-					building web applications, APIs, and developer tools
-					using modern technologies.
-				</p>
-				<div class="hero-actions">
-					<a href="#projects" class="hero-btn hero-btn-primary">
-						View My Work
-						<span>↗</span>
-					</a>
-					<a href="https://drive.google.com/file/d/15V_I5zW-iQ8eYWvtQEmi6sZ-6DgWGvya/view?usp=sharing"
-						target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-secondary">
-						Download Resume
-						<span>↓</span>
-					</a>
-				</div>
-				<div class="hero-stack">
-					<span>JavaScript</span>
-					<span>React</span>
-					<span>Python</span>
-					<span>Django</span>
-					<span>Node.js</span>
-					<span>Git</span>
-				</div>
-			</div>
-			<!-- Right Developer Card -->
-			<div class="hero-visual">
-				<div class="code-card">
-					<div class="code-header">
-						<div class="window-dots">
-							<span class="first-dot"></span>
-							<span class="second-dot"></span>
-							<span class="third-dot"></span>
-						</div>
-						<span class="code-file">developer.js</span>
+	<main>
+		<!--================================== Main / Hero Section =================================-->
+		<section class="hero" id="home">
+			<div class="hero-container">
+				<!-- Left Content -->
+				<div class="hero-content">
+					<div class="hero-eyebrow">
+						<span class="status-dot"></span>
+						SOFTWARE ENGINEER
 					</div>
-					<div class="code-content">
-						<div>
-							<span class="code-keyword">const</span>
-							<span class="code-variable">developer</span>
-							<span>=</span>
-							<span>{</span>
-						</div>
-						<div class="code-indent">
-							<span class="code-property">name:</span>
-							<span class="code-string">"Subramanya K S"</span>,
-						</div>
-						<div class="code-indent">
-							<span class="code-property">role:</span>
-							<span class="code-string">"Software Engineer"</span>,
-						</div>
-						<div class="code-indent">
-							<span class="code-property">focus:</span>
-							<span class="code-string">"Web &amp; APIs"</span>,
-						</div>
-						<div class="code-indent">
-							<span class="code-property">openSource:</span>
-							<span class="code-boolean">true</span>,
-						</div>
-						<div class="code-indent">
-							<span class="code-property">coffee:</span>
-							<span class="code-boolean">true</span>
-						</div>
-						<div>
-							<span>}</span>
-						</div>
-						<br>
-						<div>
-							<span class="code-comment">// Build. Learn. Contribute.</span>
-						</div>
-					</div>
-				</div>
-				<!-- Floating card -->
-				<div class="floating-card">
-					<div class="floating-icon">&lt;/&gt;</div>
-					<div>
-						<strong>Building &amp; learning</strong>
-						<small>One project at a time.</small>
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Scroll indicator -->
-		<a href="#about" class="scroll-indicator">
-			<span>SCROLL TO EXPLORE</span>
-			<span class="scroll-arrow">↓</span>
-		</a>
-	</section>
-	<!--================================================ END OF HERO SECTION ===========================================-->
-
-	<!--================================================= About Section =================================================-->
-	<section class="about" id="about">
-		<div class="about-container reveal">
-			<div class="about-grid">
-				<!-- Image -->
-				<div class="about-image-wrapper">
-					<div class="about-image">
-						<img src="./images/subbu1.png" alt="Subramanya K S" loading="lazy">
-					</div>
-					<!-- Decorative element -->
-					<div class="image-decoration"></div>
-					<!-- Small floating card -->
-					<div class="about-badge">
-						<span class="badge-dot"></span>
-						<div>
-							<strong>Always learning</strong>
-							<small>Always building</small>
-						</div>
-					</div>
-				</div>
-
-				<!-- Content -->
-				<div class="about-content">
-					<div class="about-role">
-						Software Engineer
-						<span>·</span>
-						Web Developer
-						<span>·</span>
-						Open Source
-					</div>
-
-					<h3>
-						Hi, I'm
-						<span>Subramanya K S.</span>
-					</h3>
-
-					<p>
-						I'm a software engineer who enjoys building practical
-						applications that solve real-world problems. My interests
-						span web development, backend APIs, Android applications,
-						and developer tools.
+					<h1>
+						Building practical software
+						<span>for real-world problems.</span>
+					</h1>
+					<p class="hero-description">
+						I'm <span class="hero-name">Subramanya K S</span>, a software engineer building
+						full-stack web apps, cross-platform mobile applications, APIs,
+						and open-source developer tools.
 					</p>
-
-					<p>
-						I enjoy taking an idea from a simple concept to a working
-						product — designing the interface, writing the backend,
-						connecting APIs, working with databases, and solving the
-						problems that appear along the way.
-					</p>
-
-					<!-- Highlights -->
-					<div class="about-highlights">
-						<div class="highlight-item">
-							<span class="highlight-number">01</span>
-							<div>
-								<h4>Build</h4>
-								<p>Web apps &amp; APIs</p>
-							</div>
-						</div>
-
-						<div class="highlight-item">
-							<span class="highlight-number">02</span>
-							<div>
-								<h4>Explore</h4>
-								<p>New technologies</p>
-							</div>
-						</div>
-
-						<div class="highlight-item">
-							<span class="highlight-number">03</span>
-							<div>
-								<h4>Contribute</h4>
-								<p>Open source</p>
-							</div>
-						</div>
-					</div>
-
-					<!-- Actions -->
-					<div class="about-actions">
-						<a href="#projects" class="btn-primary">
-							View my work
+					<div class="hero-actions">
+						<a href="#projects" class="hero-btn hero-btn-primary">
+							View My Work
 							<span>↗</span>
 						</a>
-
 						<a href="https://drive.google.com/file/d/15V_I5zW-iQ8eYWvtQEmi6sZ-6DgWGvya/view?usp=sharing"
-							target="_blank" rel="noopener noreferrer" class="btn-secondary">
+							target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-secondary">
 							Download Resume
 							<span>↓</span>
 						</a>
 					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!--====================================================== END OF ABOUT SECTION =============================================-->
-
-	<!--============================================================== Experience ===========================================-->
-	<section class="experiences py-5" id="experience">
-		<div class="container reveal">
-			<div class="projects-header">
-				<div class="section-label">
-					<span></span>
-					EXPERIENCE
-				</div>
-				<div class="projects-heading-row">
-					<div>
-						<h2>
-							Where I've <span>worked.</span>
-						</h2>
-						<p>
-							A look at the roles, responsibilities, and experiences that have shaped how I build software
-							and solve real-world problems.
-						</p>
+					<div class="hero-stack">
+						<span>TypeScript</span>
+						<span>React</span>
+						<span>React Native</span>
+						<span>Flutter</span>
+						<span>Python</span>
+						<span>FastAPI</span>
+						<span>Postgres</span>
 					</div>
 				</div>
-			</div>
-			<div class="timeline">
-				<div class="container-e left-container">
-					<div class="timeline-bullet"></div>
-					<div class="text-box experience-card">
-						<h3 class="card-title">Software Development Engineer</h3>
-						<h5 class="card-subtitle">Infosys</h5>
-						<p class="card-text"><small class="text-white">2022 – Present</small></p>
-						<div>
-							<p class="experience-card-text">Working on full-stack and mobile application development,
-								APIs, debugging, and maintainable software solutions.</p>
-							<ul class="bullet-points">
-								<li>Develop and maintain mobile applications.</li>
-								<li>Develop and integrate REST APIs.</li>
-								<li>Work with databases and application data.</li>
-								<li>Investigate and resolve technical issues.</li>
-							</ul>
+				<!-- Right Developer Card -->
+				<div class="hero-visual">
+					<div class="code-card">
+						<div class="code-header">
+							<div class="window-dots">
+								<span class="first-dot"></span>
+								<span class="second-dot"></span>
+								<span class="third-dot"></span>
+							</div>
+							<span class="code-file">developer.js</span>
 						</div>
-						<div class="project-tech">
-							<span>ReactJS</span>
-							<span>React Native</span>
-							<span>FastAPI</span>
-							<span>Postgres</span>
-						</div>
-						<span class="left-container-arrow"></span>
-					</div>
-				</div>
-
-				<div class="container-e right-container">
-					<div class="timeline-bullet"></div>
-					<div class="text-box experience-card">
-						<h3 class="card-title">Web Development Intern</h3>
-						<h5 class="card-subtitle">Ekathva Innovations Pvt. Ltd</h5>
-						<p class="card-text"><small class="text-white">2021</small></p>
-						<div>
-							<p class="experience-card-text">Built REST APIs for the Ayucare Management platform.</p>
-							<ul class="bullet-points">
-								<li>Designed backend API endpoints for application workflows.</li>
-								<li>Worked with Django models and database-driven functionality.</li>
-								<li>Integrated backend services into the broader application.</li>
-								<li>Gained experience working in a collaborative development environment.</li>
-							</ul>
-						</div>
-						<div class="project-tech">
-							<span>Python</span>
-							<span>Django</span>
-							<span>MongoDB</span>
-							<span>REST API</span>
-						</div>
-						<span class="right-container-arrow"></span>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!--============================================= END OF EXPERIENCE SECTION ==============================================-->
-
-	<!--======================================================= Project Section ===============================================-->
-	<section class="projects-section" id="projects">
-		<div class="projects-container reveal">
-			<div class="projects-header">
-				<div class="section-label">
-					<span></span>
-					FEATURED PROJECTS
-				</div>
-				<div class="projects-heading-row">
-					<div>
-						<h2>
-							Things I've <span>built.</span>
-						</h2>
-						<p>
-							A selection of projects I've built while exploring
-							web development, APIs, and practical software solutions.
-						</p>
-					</div>
-					<a href="https://github.com/SubramanyaKS?tab=repositories" target="_blank"
-						rel="noopener noreferrer" class="view-all-link">
-						View all projects
-						<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-					</a>
-				</div>
-			</div>
-			<div class="projects-grid">
-				<article class="project-card">
-					<div class="project-image">
-						<img src="./images/text-sql.png" alt="Gemini SQL Interface screenshot" loading="lazy">
-						<div class="project-category">AI APPLICATION</div>
-					</div>
-					<div class="project-content">
-						<div class="project-number">01</div>
-						<h3>Gemini SQL Interface</h3>
-						<p>
-							A compact, production-minded Streamlit application that converts natural-language questions
-							into SQL using Google's Gemini API and executes safe, read-mostly queries against a
-							relational database.
-						</p>
-						<div class="project-tech">
-							<span>Python</span>
-							<span>Streamlit</span>
-							<span>Gemini API</span>
-							<span>SQL</span>
-						</div>
-						<div class="project-actions">
-							<a href="https://github.com/SubramanyaKS/gemini-sql-interface" target="_blank"
-								rel="noopener noreferrer" class="project-link">
-								<span>GitHub</span>
-								<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<article class="project-card">
-					<div class="project-image">
-						<img src="./images/arivu_screenshot.webp" alt="Arivu AI screenshot" loading="lazy">
-						<div class="project-category">MOBILE APPLICATION</div>
-					</div>
-					<div class="project-content">
-						<div class="project-number">02</div>
-						<h3>Arivu AI</h3>
-						<p>
-							An offline-first mobile AI assistant powered by on-device GGUF inference via embedded llama.cpp. Features full-duplex voice interaction (STT/TTS), local SQLite chat storage, and offline function calling for native device tools (alarms, battery diagnostics, reminders, and flashlight).
-						</p>
-						<div class="project-tech">
-							<span>Flutter</span>
-							<span>llama.cpp</span>
-							<span>Riverpod</span>
-							<span>SQLite</span>
-						</div>
-						<div class="project-actions">
-							<a href="https://github.com/SubramanyaKS/ArivuAI" target="_blank"
-								rel="noopener noreferrer" class="project-link">
-								<span>GitHub</span>
-								<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<article class="project-card">
-					<div class="project-image">
-						<img src="./images/phrasepics.png" alt="PhrasePic AI image generator screenshot" loading="lazy">
-						<div class="project-category">WEB APPLICATION</div>
-					</div>
-					<div class="project-content">
-						<div class="project-number">03</div>
-						<h3>PhrasePic</h3>
-						<p>
-							An AI image generation web application built with Next.js and Stability AI's Stable
-							Diffusion model API hosted on Hugging Face.
-						</p>
-						<div class="project-tech">
-							<span>Next.js</span>
-							<span>HuggingFace</span>
-							<span>Supabase</span>
-						</div>
-						<div class="project-actions">
-							<a href="https://github.com/SubramanyaKS/PhrasePic" target="_blank"
-								rel="noopener noreferrer" class="project-link">
-								<span>GitHub</span>
-								<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-							</a>
-						</div>
-					</div>
-				</article>
-			</div>
-		</div>
-	</section>
-	<!--===================================== END OF PROJECT SECTION =======================================================-->
-
-	<!--===================================== Package Section =======================================================-->
-	<section class="packages-section" id="packages">
-		<div class="packages-container reveal">
-			<div class="projects-header">
-				<div class="section-label">
-					<span></span>
-					FEATURED PACKAGES
-				</div>
-				<div class="projects-heading-row">
-					<div>
-						<h2>
-							Open source <span>packages.</span>
-						</h2>
-						<p>
-							Reusable NPM packages I've built and published to simplify
-							common frontend and networking workflows.
-						</p>
-					</div>
-					<a href="https://www.npmjs.com/~subramanyaks" target="_blank" rel="noopener noreferrer"
-						class="view-all-link">
-						View all packages
-						<span>↗</span>
-					</a>
-				</div>
-			</div>
-			<div class="row g-4">
-				<div class="col-md-6">
-					<div class="package-card h-100">
-						<div class="card-body d-flex flex-column">
-							<h5 class="card-title mb-3">reactjs-toggleswitch</h5>
-							<p class="card-text flex-grow-1">A customizable toggle switch component implemented using
-								React and TypeScript for modern React applications.</p>
-							<div class="d-flex justify-content-between align-items-center mt-3">
-								<a href="https://www.npmjs.com/package/reactjs-toggleswitch"
-									aria-label="View reactjs-toggleswitch on NPM" title="NPM Package" target="_blank"
-									rel="noopener noreferrer" class="rounded-icon-button">
-									<i class="fa-brands fa-npm"></i>
-								</a>
-								<a href="https://github.com/SubramanyaKS/reactjs-toggleswitch" target="_blank"
-									rel="noopener noreferrer" aria-label="View reactjs-toggleswitch on GitHub"
-									title="GitHub Repository" class="rounded-icon-button">
-									<i class="fab fa-github"></i>
-								</a>
+						<div class="code-content">
+							<div>
+								<span class="code-keyword">const</span>
+								<span class="code-variable">developer</span>
+								<span>=</span>
+								<span>{</span>
+							</div>
+							<div class="code-indent">
+								<span class="code-property">name:</span>
+								<span class="code-string">"Subramanya K S"</span>,
+							</div>
+							<div class="code-indent">
+								<span class="code-property">role:</span>
+								<span class="code-string">"Software Engineer"</span>,
+							</div>
+							<div class="code-indent">
+								<span class="code-property">focus:</span>
+								<span class="code-string">"Full-Stack, Mobile &amp; AI"</span>,
+							</div>
+							<div class="code-indent">
+								<span class="code-property">openSource:</span>
+								<span class="code-boolean">true</span>,
+							</div>
+							<div class="code-indent">
+								<span class="code-property">coffee:</span>
+								<span class="code-boolean">true</span>
+							</div>
+							<div>
+								<span>}</span>
+							</div>
+							<br>
+							<div>
+								<span class="code-comment">// Build. Learn. Contribute.</span>
 							</div>
 						</div>
 					</div>
-				</div>
-				<div class="col-md-6">
-					<div class="package-card h-100">
-						<div class="card-body d-flex flex-column">
-							<h5 class="card-title mb-3">fetch-retry-logic</h5>
-							<p class="card-text flex-grow-1">A lightweight, zero-dependency wrapper for the native Fetch
-								API that adds exponential backoff, jitter, and customizable retry logic.</p>
-							<div class="d-flex justify-content-between align-items-center mt-3">
-								<a href="https://www.npmjs.com/package/fetch-retry-logic"
-									aria-label="View fetch-retry-logic on NPM" title="NPM Package" target="_blank"
-									rel="noopener noreferrer" class="rounded-icon-button">
-									<i class="fa-brands fa-npm"></i>
-								</a>
-								<a href="https://github.com/SubramanyaKS/fetch-retry-logic" target="_blank"
-									rel="noopener noreferrer" aria-label="View fetch-retry-logic on GitHub"
-									title="GitHub Repository" class="rounded-icon-button">
-									<i class="fab fa-github"></i>
-								</a>
-							</div>
+					<!-- Floating card -->
+					<div class="floating-card">
+						<div class="floating-icon">&lt;/&gt;</div>
+						<div>
+							<strong>Building &amp; learning</strong>
+							<small>One project at a time.</small>
 						</div>
 					</div>
 				</div>
 			</div>
-		</div>
-	</section>
-	<!--===================================== END Package Section =======================================================-->
+			<!-- Scroll indicator -->
+			<a href="#about" class="scroll-indicator">
+				<span>SCROLL TO EXPLORE</span>
+				<span class="scroll-arrow">↓</span>
+			</a>
+		</section>
+		<!--================================================ END OF HERO SECTION ===========================================-->
 
-	<!--============================================= Skills ===========================================================-->
-	<section class="personal-skill py-5" id="skill">
-		<div class="container py-5 reveal">
-			<div class="projects-header">
-				<div class="section-label">
-					<span></span>
-					SKILLS
-				</div>
-				<div class="projects-heading-row">
-					<div>
-						<h2>What I work <span>with.</span></h2>
+		<!--================================================= About Section =================================================-->
+		<section class="about" id="about">
+			<div class="about-container reveal">
+				<div class="about-grid">
+					<!-- Image -->
+					<div class="about-image-wrapper">
+						<div class="about-image">
+							<img src="./images/subbu1.png" alt="Subramanya K S" width="200" height="200" loading="lazy">
+						</div>
+						<!-- Decorative element -->
+						<div class="image-decoration"></div>
+						<!-- Small floating card -->
+						<div class="about-badge">
+							<span class="badge-dot"></span>
+							<div>
+								<strong>Always learning</strong>
+								<small>Always building</small>
+							</div>
+						</div>
+					</div>
+
+					<!-- Content -->
+					<div class="about-content">
+						<div class="about-role">
+							Software Engineer
+							<span>·</span>
+							Web Developer
+							<span>·</span>
+							Open Source
+						</div>
+
+						<h3>
+							Hi, I'm
+							<span>Subramanya K S.</span>
+						</h3>
+
 						<p>
-							A practical overview of the technologies and tools I use
-							to build applications, APIs, and software solutions.
+							I'm a software engineer who enjoys building practical
+							applications that solve real-world problems. My interests
+							span web development, backend APIs, Android applications,
+							and developer tools.
 						</p>
+
+						<p>
+							I enjoy taking an idea from a simple concept to a working
+							product — designing the interface, writing the backend,
+							connecting APIs, working with databases, and solving the
+							problems that appear along the way.
+						</p>
+
+						<!-- Highlights -->
+						<div class="about-highlights">
+							<div class="highlight-item">
+								<span class="highlight-number">01</span>
+								<div>
+									<h4>Full-Stack &amp; Mobile</h4>
+									<p>React, React Native &amp; Flutter</p>
+								</div>
+							</div>
+
+							<div class="highlight-item">
+								<span class="highlight-number">02</span>
+								<div>
+									<h4>Backend &amp; AI</h4>
+									<p>FastAPI, Node.js &amp; LLMs</p>
+								</div>
+							</div>
+
+							<div class="highlight-item">
+								<span class="highlight-number">03</span>
+								<div>
+									<h4>Open Source</h4>
+									<p>Published NPM packages</p>
+								</div>
+							</div>
+						</div>
+
+						<!-- Actions -->
+						<div class="about-actions">
+							<a href="#projects" class="btn-primary">
+								View my work
+								<span>↗</span>
+							</a>
+
+							<a href="https://drive.google.com/file/d/15V_I5zW-iQ8eYWvtQEmi6sZ-6DgWGvya/view?usp=sharing"
+								target="_blank" rel="noopener noreferrer" class="btn-secondary">
+								Download Resume
+								<span>↓</span>
+							</a>
+						</div>
 					</div>
 				</div>
 			</div>
-			<div class="row g-4">
-				<div class="col-sm-6 col-lg-4">
-					<div class="project-card h-100">
-						<div class="card-body">
-							<h5 class="card-title text-center"><b>WEB</b></h5>
-							<div class="project-tech justify-content-center">
+		</section>
+		<!--====================================================== END OF ABOUT SECTION =============================================-->
+
+		<!--============================================================== Experience ===========================================-->
+		<section class="experiences section-padded" id="experience">
+			<div class="site-container reveal">
+				<div class="projects-header">
+					<div class="section-label">
+						<span></span>
+						EXPERIENCE
+					</div>
+					<div class="projects-heading-row">
+						<div>
+							<h2>
+								Where I've <span>worked.</span>
+							</h2>
+							<p>
+								A look at the roles, responsibilities, and experiences that have shaped how I build software
+								and solve real-world problems.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="timeline">
+					<div class="container-e left-container">
+						<div class="timeline-bullet"></div>
+						<div class="text-box experience-card">
+							<h3 class="card-title">Software Development Engineer</h3>
+							<h5 class="card-subtitle">Infosys</h5>
+							<p class="card-text"><small>2022 – Present</small></p>
+							<div>
+								<p class="experience-card-text">Building and maintaining production full-stack web and
+									cross-platform mobile applications backed by scalable APIs.</p>
+								<ul class="bullet-points">
+									<li>Build and ship cross-platform mobile features with React Native and responsive web interfaces with React.</li>
+									<li>Design, develop, and integrate RESTful backend services using FastAPI to power core workflows.</li>
+									<li>Design relational schemas, write optimized queries, and manage application data in PostgreSQL.</li>
+									<li>Debug production issues, improve reliability, and maintain clean, testable code across releases.</li>
+								</ul>
+							</div>
+							<div class="project-tech">
 								<span>React</span>
-								<span>Next.js</span>
-								<span>TypeScript</span>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-sm-6 col-lg-4">
-					<div class="project-card h-100">
-						<div class="card-body">
-							<h5 class="card-title text-center"><b>BACKEND</b></h5>
-							<div class="project-tech justify-content-center">
-								<span>Node.js</span>
-								<span>FastAPI</span>
-								<span>Spring Boot</span>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-sm-6 col-lg-4">
-					<div class="project-card h-100">
-						<div class="card-body">
-							<h5 class="card-title text-center"><b>MOBILE</b></h5>
-							<div class="project-tech justify-content-center">
 								<span>React Native</span>
-								<span>Flutter</span>
-								<span>Android</span>
+								<span>FastAPI</span>
+								<span>PostgreSQL</span>
 							</div>
+							<span class="left-container-arrow"></span>
 						</div>
 					</div>
-				</div>
-				<div class="col-sm-6 col-lg-6">
-					<div class="project-card h-100">
-						<div class="card-body">
-							<h5 class="card-title text-center"><b>DATABASE</b></h5>
-							<div class="project-tech justify-content-center">
-								<span>Postgres</span>
+
+					<div class="container-e right-container">
+						<div class="timeline-bullet"></div>
+						<div class="text-box experience-card">
+							<h3 class="card-title">Web Development Intern</h3>
+							<h5 class="card-subtitle">Ekathva Innovations Pvt. Ltd</h5>
+							<p class="card-text"><small>2021</small></p>
+							<div>
+								<p class="experience-card-text">Built backend REST APIs and data workflows for the Ayucare Management platform.</p>
+								<ul class="bullet-points">
+									<li>Designed and implemented Django REST API endpoints for core platform workflows.</li>
+									<li>Built data models and MongoDB-backed persistence for dynamic application features.</li>
+									<li>Collaborated with frontend engineers to integrate services and validate end-to-end flows.</li>
+								</ul>
+							</div>
+							<div class="project-tech">
+								<span>Python</span>
+								<span>Django</span>
 								<span>MongoDB</span>
-								<span>MySQL</span>
+								<span>REST API</span>
 							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-sm-12 col-lg-6">
-					<div class="project-card h-100">
-						<div class="card-body">
-							<h5 class="card-title text-center"><b>TOOLS</b></h5>
-							<div class="project-tech justify-content-center">
-								<span>Docker</span>
-								<span>Git</span>
-								<span>Postman</span>
-							</div>
+							<span class="right-container-arrow"></span>
 						</div>
 					</div>
 				</div>
 			</div>
-		</div>
-	</section>
-	<!--======================================================= END OF SKILLS SECTION =========================================-->
+		</section>
+		<!--============================================= END OF EXPERIENCE SECTION ==============================================-->
 
-	<!--============================================== CONTACT SECTION =======================================-->
-	<section class="contact py-5" id="contact">
-		<div class="container reveal">
-			<div class="section-label">
-				<span></span>
-				LET'S CONNECT
-			</div>
+		<!--======================================================= Project Section ===============================================-->
+		<section class="projects-section" id="projects">
+			<div class="projects-container reveal">
+				<div class="projects-header">
+					<div class="section-label">
+						<span></span>
+						FEATURED PROJECTS
+					</div>
+					<div class="projects-heading-row">
+						<div>
+							<h2>
+								Things I've <span>built.</span>
+							</h2>
+							<p>
+								A selection of projects I've built while exploring
+								web development, APIs, and practical software solutions.
+							</p>
+						</div>
+						<a href="https://github.com/SubramanyaKS?tab=repositories" target="_blank"
+							rel="noopener noreferrer" class="view-all-link">
+							View all projects
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+						</a>
+					</div>
+				</div>
+				<div class="projects-grid">
+					<article class="project-card">
+						<div class="project-image">
+							<img src="./images/arivu_screenshot.webp" alt="Arivu AI screenshot" loading="lazy">
+							<div class="project-category">MOBILE APPLICATION</div>
+						</div>
+						<div class="project-content">
+							<div class="project-number">02</div>
+							<h3>Arivu AI</h3>
+							<p>
+								An offline-first mobile AI assistant powered by on-device GGUF inference via embedded llama.cpp.
+								Features full-duplex voice interaction (STT/TTS), local SQLite chat storage, and offline function
+								calling for native device tools (alarms, battery diagnostics, reminders, and flashlight).
+							</p>
+							<div class="project-tech">
+								<span>Flutter</span>
+								<span>llama.cpp</span>
+								<span>Riverpod</span>
+								<span>SQLite</span>
+							</div>
+							<div class="project-actions">
+								<a href="https://github.com/SubramanyaKS/ArivuAI" target="_blank"
+									rel="noopener noreferrer" class="project-link">
+									<span>GitHub</span>
+									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+								</a>
+							</div>
+						</div>
+					</article>
+					<article class="project-card">
+						<div class="project-image">
+							<img src="./images/text-to-sql.webp" alt="Gemini SQL Interface screenshot" width="1919" height="922" loading="lazy">
+							<div class="project-category">AI APPLICATION</div>
+						</div>
+						<div class="project-content">
+							<div class="project-number">01</div>
+							<h3>Gemini SQL Interface</h3>
+							<p>
+								A compact, production-minded Streamlit application that converts natural-language questions
+								into SQL using Google's Gemini API and executes safe, read-mostly queries against a
+								relational database.
+							</p>
+							<div class="project-tech">
+								<span>Python</span>
+								<span>Streamlit</span>
+								<span>Gemini API</span>
+								<span>SQL</span>
+							</div>
+							<div class="project-actions">
+								<a href="https://github.com/SubramanyaKS/gemini-sql-interface" target="_blank"
+									rel="noopener noreferrer" class="project-link">
+									<span>GitHub</span>
+									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+								</a>
+							</div>
+						</div>
+					</article>
 
-			<div class="contact-content">
-				<h2>
-					Have a <span>project</span> or <span>idea?</span>
-				</h2>
-
-				<p>
-					I'm always open to discussing software,
-					interesting projects, and new opportunities.
-				</p>
-
-				<div class="contact-actions">
-					<a href="mailto:subramanyaks2205@gmail.com" class="contact-button">
-						Get in touch <span><i class="fa-solid fa-paper-plane"></i></span>
-					</a>
-					<button type="button" id="copyEmailBtn" class="copy-email-button"
-						data-email="subramanyaks2205@gmail.com" aria-label="Copy email address">
-						<i class="fa-regular fa-copy" aria-hidden="true"></i>
-						<span>Copy email</span>
-					</button>
+					<article class="project-card">
+						<div class="project-image">
+							<img src="./images/phrasepics.webp" alt="PhrasePic AI image generator screenshot" width="1908" height="927" loading="lazy">
+							<div class="project-category">WEB APPLICATION</div>
+						</div>
+						<div class="project-content">
+							<div class="project-number">03</div>
+							<h3>PhrasePic</h3>
+							<p>
+								An AI image generation web application built with Next.js and Stability AI's Stable
+								Diffusion model API hosted on Hugging Face.
+							</p>
+							<div class="project-tech">
+								<span>Next.js</span>
+								<span>HuggingFace</span>
+								<span>Supabase</span>
+							</div>
+							<div class="project-actions">
+								<a href="https://github.com/SubramanyaKS/PhrasePic" target="_blank"
+									rel="noopener noreferrer" class="project-link">
+									<span>GitHub</span>
+									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+								</a>
+							</div>
+						</div>
+					</article>
 				</div>
 			</div>
+		</section>
+		<!--===================================== END OF PROJECT SECTION =======================================================-->
 
-			<div class="contact-links">
-				<div class="brand">
-					<a href="https://github.com/SubramanyaKS" target="_blank" rel="noopener noreferrer">
-						<i class="fa-brands fa-github"></i>
-						GitHub
-						<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-					</a>
+		<!--===================================== Package Section =======================================================-->
+		<section class="packages-section" id="packages">
+			<div class="packages-container reveal">
+				<div class="projects-header">
+					<div class="section-label">
+						<span></span>
+						FEATURED PACKAGES
+					</div>
+					<div class="projects-heading-row">
+						<div>
+							<h2>
+								Open source <span>packages.</span>
+							</h2>
+							<p>
+								Reusable NPM packages I've built and published to simplify
+								common frontend and networking workflows.
+							</p>
+						</div>
+						<a href="https://www.npmjs.com/~subramanyaks" target="_blank" rel="noopener noreferrer"
+							class="view-all-link">
+							View all packages
+							<span>↗</span>
+						</a>
+					</div>
+				</div>
+				<div class="packages-grid">
+					<article class="package-card">
+						<h3 class="card-title">reactjs-toggleswitch</h3>
+						<p class="card-text">A customizable, accessible toggle switch component built with
+							React and TypeScript for modern React applications.</p>
+						<div class="project-tech">
+							<span>React</span>
+							<span>TypeScript</span>
+							<span>UI Component</span>
+						</div>
+						<div class="package-actions">
+							<a href="https://www.npmjs.com/package/reactjs-toggleswitch"
+								aria-label="View reactjs-toggleswitch on NPM" title="NPM Package" target="_blank"
+								rel="noopener noreferrer" class="rounded-icon-button">
+								<i class="fa-brands fa-npm"></i>
+							</a>
+							<a href="https://github.com/SubramanyaKS/reactjs-toggleswitch" target="_blank"
+								rel="noopener noreferrer" aria-label="View reactjs-toggleswitch on GitHub"
+								title="GitHub Repository" class="rounded-icon-button">
+								<i class="fab fa-github"></i>
+							</a>
+						</div>
+					</article>
+
+					<article class="package-card">
+						<h3 class="card-title">fetch-retry-logic</h3>
+						<p class="card-text">A lightweight, zero-dependency wrapper for the native Fetch
+							API that adds exponential backoff, jitter, and customizable retry logic.</p>
+						<div class="project-tech">
+							<span>TypeScript</span>
+							<span>Fetch API</span>
+							<span>Zero Dependencies</span>
+						</div>
+						<div class="package-actions">
+							<a href="https://www.npmjs.com/package/fetch-retry-logic"
+								aria-label="View fetch-retry-logic on NPM" title="NPM Package" target="_blank"
+								rel="noopener noreferrer" class="rounded-icon-button">
+								<i class="fa-brands fa-npm"></i>
+							</a>
+							<a href="https://github.com/SubramanyaKS/fetch-retry-logic" target="_blank"
+								rel="noopener noreferrer" aria-label="View fetch-retry-logic on GitHub"
+								title="GitHub Repository" class="rounded-icon-button">
+								<i class="fab fa-github"></i>
+							</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+		<!--===================================== END Package Section =======================================================-->
+
+		<!--============================================= Skills ===========================================================-->
+		<section class="personal-skill section-padded" id="skill">
+			<div class="site-container reveal">
+				<div class="projects-header">
+					<div class="section-label">
+						<span></span>
+						SKILLS
+					</div>
+					<div class="projects-heading-row">
+						<div>
+							<h2>What I work <span>with.</span></h2>
+							<p>
+								A practical overview of the technologies and tools I use
+								to build applications, APIs, and software solutions.
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="skills-grid">
+					<div class="skill-card">
+						<h3>WEB</h3>
+						<div class="project-tech">
+							<span>React</span>
+							<span>Next.js</span>
+							<span>TypeScript</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<h3>BACKEND</h3>
+						<div class="project-tech">
+							<span>Node.js</span>
+							<span>FastAPI</span>
+							<span>Spring Boot</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<h3>MOBILE</h3>
+						<div class="project-tech">
+							<span>React Native</span>
+							<span>Flutter</span>
+							<span>Android</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<h3>DATABASE</h3>
+						<div class="project-tech">
+							<span>Postgres</span>
+							<span>MongoDB</span>
+							<span>MySQL</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<h3>TOOLS</h3>
+						<div class="project-tech">
+							<span>Docker</span>
+							<span>Git</span>
+							<span>Postman</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!--======================================================= END OF SKILLS SECTION =========================================-->
+
+		<!--============================================== CONTACT SECTION =======================================-->
+		<section class="contact" id="contact">
+			<div class="site-container reveal">
+				<div class="section-label">
+					<span></span>
+					LET'S CONNECT
 				</div>
 
-				<div class="brand">
-					<a href="https://www.linkedin.com/in/subramanya-k-s-b74a92204/" target="_blank"
-						rel="noopener noreferrer">
-						<i class="fa-brands fa-linkedin-in"></i>
-						LinkedIn
-						<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-					</a>
+				<div class="contact-content">
+					<h2>
+						Have a <span>project</span> or <span>idea?</span>
+					</h2>
+
+					<p>
+						I'm always open to discussing software,
+						interesting projects, and new opportunities.
+					</p>
+
+					<div class="contact-actions">
+						<a href="mailto:subramanyaks2205@gmail.com" class="contact-button">
+							Get in touch <span><i class="fa-solid fa-paper-plane"></i></span>
+						</a>
+						<button type="button" id="copyEmailBtn" class="copy-email-button"
+							data-email="subramanyaks2205@gmail.com" aria-label="Copy email address">
+							<i class="fa-regular fa-copy" aria-hidden="true"></i>
+							<span>Copy email</span>
+						</button>
+					</div>
 				</div>
 
-				<div class="brand">
-					<a href="https://x.com/DeveloperSubbu" target="_blank" rel="noopener noreferrer">
-						<i class="fa-brands fa-x-twitter"></i>
-						X
-						<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+				<div class="contact-links">
+					<div class="brand">
+						<a href="https://github.com/SubramanyaKS" target="_blank" rel="noopener noreferrer">
+							<i class="fa-brands fa-github"></i>
+							GitHub
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+						</a>
+					</div>
+
+					<div class="brand">
+						<a href="https://www.linkedin.com/in/subramanya-k-s-b74a92204/" target="_blank"
+							rel="noopener noreferrer">
+							<i class="fa-brands fa-linkedin-in"></i>
+							LinkedIn
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+						</a>
+					</div>
+
+					<div class="brand">
+						<a href="https://x.com/DeveloperSubbu" target="_blank" rel="noopener noreferrer">
+							<i class="fa-brands fa-x-twitter"></i>
+							X
+							<span><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+						</a>
+					</div>
+				</div>
+
+				<div class="back-to-top-wrap">
+					<a aria-label="Back to top" title="Go to top" href="#home" class="back-to-top">
+						<i class="fa-solid fa-arrow-up"></i>
 					</a>
 				</div>
 			</div>
-
-			<div class="text-center mt-5">
-				<a aria-label="Back to top" title="Go to top" href="#home" class="back-to-top">
-					<i class="fa-solid fa-arrow-up"></i>
-				</a>
-			</div>
-		</div>
-	</section>
-	<!--===================================== END OF CONTACT SECTION ====================================================================-->
+		</section>
+		<!--===================================== END OF CONTACT SECTION ====================================================================-->
+	</main>
 
 	<!--======================================== FOOTER SECTION ==========================================================================-->
 	<footer class="footer">
-		<p class="text-center mb-0">&copy; 2026. Designed with <i class="fas fa-heart" style="color: #ef4444;" aria-hidden="true"></i> by Subramanya K S.</p>
+		<p>&copy; 2026. Designed with <i class="fas fa-heart" style="color: #ef4444;" aria-hidden="true"></i> by Subramanya K S.</p>
 	</footer>
 	<!--==================================== END OF FOOTER SECTION =======================================================================-->
 
-	<!-- Bootstrap JS Bundle (includes Popper) -->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
-		integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
-		crossorigin="anonymous"></script>
-
-	<!-- Scroll Reveal, Active Nav Scrollspy, Mobile Menu Auto-Close & Copy Email -->
+	<!-- Vanilla JS: Mobile Nav, Scroll Reveal, Scrollspy & Copy Email -->
 	<script>
 		document.addEventListener("DOMContentLoaded", function () {
-			// 1. Scroll Reveal
+			// 1. Mobile Navigation Toggle
+			const navToggle = document.getElementById("navToggle");
+			const navMenu = document.getElementById("collapsibleNavbar");
+			const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+			function closeMenu() {
+				if (!navMenu || !navToggle) return;
+				navMenu.classList.remove("open");
+				navToggle.setAttribute("aria-expanded", "false");
+				const icon = navToggle.querySelector("i");
+				if (icon) icon.className = "fa-solid fa-bars";
+			}
+
+			if (navToggle && navMenu) {
+				navToggle.addEventListener("click", () => {
+					const isOpen = navMenu.classList.toggle("open");
+					navToggle.setAttribute("aria-expanded", String(isOpen));
+					const icon = navToggle.querySelector("i");
+					if (icon) icon.className = isOpen ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+				});
+
+				navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+				document.addEventListener("keydown", (e) => {
+					if (e.key === "Escape" && navMenu.classList.contains("open")) {
+						closeMenu();
+					}
+				});
+			}
+
+			// 2. Scroll Reveal
 			const reveals = document.querySelectorAll(".reveal");
 			if (!("IntersectionObserver" in window)) {
 				reveals.forEach((el) => el.classList.add("active"));
@@ -730,8 +763,7 @@
 				reveals.forEach((el) => revealObserver.observe(el));
 			}
 
-			// 2. Active Nav Link Highlighting (Scrollspy)
-			const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+			// 3. Active Nav Link Highlighting (Scrollspy)
 			const sections = Array.from(navLinks)
 				.map((link) => document.querySelector(link.getAttribute("href")))
 				.filter(Boolean);
@@ -751,18 +783,6 @@
 					{ rootMargin: "-35% 0px -55% 0px" }
 				);
 				sections.forEach((section) => navObserver.observe(section));
-			}
-
-			// 3. Auto-close mobile navbar on link click
-			const navCollapse = document.getElementById("collapsibleNavbar");
-			if (navCollapse && typeof bootstrap !== "undefined") {
-				navLinks.forEach((link) => {
-					link.addEventListener("click", () => {
-						if (navCollapse.classList.contains("show")) {
-							bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
-						}
-					});
-				});
 			}
 
 			// 4. Copy Email button

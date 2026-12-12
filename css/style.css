@@ -40,11 +40,42 @@ body {
   overflow-x: hidden;
 }
 
+/* Skip to main content (accessibility) */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 14px;
+}
+
+/* Shared container & section spacing */
+.site-container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-padded {
+  padding: 100px 0;
+}
+
 /* Navigation */
 .navbar {
-  max-width: 100%;
-  padding: 18px 24px;
-  background-color: rgba(0, 31, 63, 0.85);
+  width: 100%;
+  padding: 16px 0;
+  background-color: rgba(0, 31, 63, 0.88);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   position: sticky;
@@ -52,28 +83,62 @@ body {
   z-index: 50;
 }
 
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar-toggler {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  color: #e2e8f0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.navbar-toggler:hover {
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
 .navbar-nav {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
   gap: 8px;
   list-style: none;
 }
 
 .nav-link {
+  display: inline-block;
   font-family: "Inter", sans-serif;
   font-weight: 600;
   font-size: 13px;
   letter-spacing: 0.08em;
-  padding: 8px 14px !important;
+  padding: 8px 14px;
   text-decoration: none;
   position: relative;
-  color: #e2e8f0 !important;
+  color: #e2e8f0;
   transition: color 0.25s ease;
 }
 
 .nav-link:hover,
 .nav-link.active {
-  color: #ffffff !important;
+  color: #ffffff;
 }
 
 .nav-link::after {
@@ -99,6 +164,44 @@ body {
   color: var(--gold);
 }
 
+@media (max-width: 768px) {
+  .navbar-toggler {
+    display: inline-flex;
+  }
+
+  .navbar-menu {
+    display: none;
+    width: 100%;
+    padding-top: 14px;
+  }
+
+  .navbar-menu.open {
+    display: block;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-link {
+    width: 100%;
+    padding: 10px 4px;
+  }
+
+  .nav-link::after {
+    left: 4px;
+    right: 4px;
+  }
+
+  .section-padded {
+    padding: 76px 0;
+  }
+}
+
 /* Scroll Reveal */
 .reveal {
   position: relative;
@@ -110,6 +213,41 @@ body {
 .reveal.active {
   transform: translateY(0);
   opacity: 1;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 26px 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(99, 102, 241, 0.65);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.skill-card h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.skill-card .project-tech {
+  justify-content: center;
+  margin-top: 0;
 }
 
 /* Package icon buttons */
@@ -140,6 +278,11 @@ body {
 }
 
 /* Back to top button */
+.back-to-top-wrap {
+  text-align: center;
+  margin-top: 48px;
+}
+
 .back-to-top {
   display: inline-flex;
   align-items: center;
@@ -166,6 +309,7 @@ body {
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   color: var(--text-muted);
   font-size: 14px;
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
