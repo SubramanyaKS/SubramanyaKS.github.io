@@ -10,10 +10,11 @@ My personal developer portfolio hosted on **GitHub Pages**, built with semantic 
 
 ## Highlights
 
-- **Zero-Framework Architecture**: Pure HTML, CSS Grid/Flexbox, and vanilla JavaScript (no Bootstrap or jQuery).
-- **Responsive & Accessible**: Mobile-first navigation with keyboard `Escape` support, skip-to-content link, `:focus-visible` states, and `prefers-reduced-motion` support.
-- **Smooth UX**: `IntersectionObserver`-powered scroll reveals and active nav scrollspy, plus one-click email copy.
-- **SEO Ready**: Open Graph & Twitter meta tags, JSON-LD `Person` structured data, `robots.txt`, and `sitemap.xml`.
+- **Zero-Framework Architecture**: Pure HTML5, CSS Grid/Flexbox, and vanilla JavaScript (no Bootstrap or jQuery).
+- **Interactive UX**: Keyboard **Command Palette (`Ctrl+K` / `⌘K`)**, accessible **Project Case Study modals**, one-click **Copy Email**, and copyable **`npm install`** bars on package cards.
+- **Responsive & Accessible**: Mobile-first navigation with `Escape` support, skip-to-content link, `:focus-visible` states, WCAG AA contrast, and `prefers-reduced-motion` support.
+- **Security Hardened**: Strict Content Security Policy (CSP), `Referrer-Policy`, Subresource Integrity (SRI) on Font Awesome, `noopener noreferrer` on external links, and zero `innerHTML` DOM manipulation.
+- **SEO & Performance Ready**: WebP images, `IntersectionObserver` scroll reveals & scrollspy, Open Graph / Twitter cards, JSON-LD `Person` schema, `robots.txt`, and `sitemap.xml`.
 
 ## Tech Stack
 
