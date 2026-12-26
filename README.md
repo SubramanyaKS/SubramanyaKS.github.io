@@ -39,8 +39,8 @@ SubramanyaKS.github.io/
     ├── arivu_screenshot.webp
     ├── logo2.png
     ├── phrasepics.webp
-    ├── subbu1.png
-    └── text-sql.webp
+    ├── subbu.webp
+    └── text-to-sql.webp
 ```
 
 ## Running Locally

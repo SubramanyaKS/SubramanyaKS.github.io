@@ -1,8 +1,8 @@
 :root {
-    --hero-card: #101214;
+    --hero-card: #061d35;
     --hero-text: #f5f5f5;
-    --hero-muted: #969da8;
-    --hero-border: #252930;
+    --hero-muted: #9ca7b8;
+    --hero-border: rgba(148, 163, 184, 0.2);
     --hero-accent: #6366f1;
     --hero-accent-hover: #5558e8;
 }
@@ -197,8 +197,8 @@
     background:
         linear-gradient(
             145deg,
-            #121518,
-            #0d0f11
+            #07203a,
+            #041527
         );
 
     box-shadow: 0 30px 80px rgba(0,0,0,0.45);
@@ -217,8 +217,8 @@
     align-items: center;
     height: 48px;
     padding: 0 18px;
-    border-bottom: 1px solid #24282e;
-    background: #0e1012;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    background: #041324;
 }
 
 .window-dots {
@@ -236,7 +236,7 @@
 .code-file {
     margin-left: auto;
     margin-right: auto;
-    color: #707782;
+    color: #94a3b8;
     font-family: "JetBrains Mono", monospace;
     font-size: 11px;
 }
@@ -274,7 +274,7 @@
 }
 
 .code-comment {
-    color: #626975;
+    color: #94a3b8;
 }
 
 /* Floating Card */
@@ -288,8 +288,8 @@
     align-items: center;
     gap: 12px;
     padding: 15px 18px;
-    background: rgba(17,19,22,0.95);
-    border: 1px solid #2a2e35;
+    background: rgba(6, 29, 53, 0.94);
+    border: 1px solid rgba(148, 163, 184, 0.22);
     border-radius: 12px;
     box-shadow:0 20px 50px rgba(0,0,0,0.4);
     backdrop-filter: blur(12px);
@@ -316,8 +316,8 @@
 .floating-card small {
     display: block;
     margin-top: 3px;
-    color: #707782;
-    font-size: 10px;
+    color: #94a3b8;
+    font-size: 11px;
 }
 
 /* Scroll Indicator */
@@ -332,8 +332,8 @@
     flex-direction: column;
     align-items: center;
     gap: 8px;
-    color: #626975;
-    font-size: 9px;
+    color: #94a3b8;
+    font-size: 10px;
     letter-spacing: 0.15em;
     text-decoration: none;
 }

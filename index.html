@@ -6,6 +6,8 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="Subramanya K S — Software Engineer building full-stack web applications, mobile apps, REST APIs, and open-source developer tools.">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'none'; base-uri 'self'; form-action 'self';">
 	<link rel="canonical" href="https://subramanyaks.github.io/" />
 
 	<!-- Open Graph / Facebook -->
@@ -20,7 +22,7 @@
 	<meta name="twitter:url" content="https://subramanyaks.github.io/" />
 	<meta name="twitter:title" content="Subramanya K S — Software Engineer" />
 	<meta name="twitter:description" content="Software Engineer building full-stack web applications, mobile apps, APIs, and open-source packages." />
-	<meta name="twitter:image" content="https://subramanyaks.github.io/images/subbu1.png" />
+	<meta name="twitter:image" content="https://subramanyaks.github.io/images/subbu.webp" />
 
 	<!-- Google Site Verification -->
 	<meta name="google-site-verification" content="V-_PTXbrTaOz05aKLRMJGBJE_w62SXOJ2OdcZ4TmPb4" />
@@ -32,7 +34,7 @@
 		"@type": "Person",
 		"name": "Subramanya K S",
 		"url": "https://subramanyaks.github.io/",
-		"image": "https://subramanyaks.github.io/images/subbu1.png",
+		"image": "https://subramanyaks.github.io/images/subbu.webp",
 		"jobTitle": "Software Development Engineer",
 		"worksFor": {
 			"@type": "Organization",
@@ -54,7 +56,9 @@
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 	<!-- Icons -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+		integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer">
 
 	<!-- Custom CSS -->
 	<link rel="stylesheet" href="./css/style.css">
@@ -101,6 +105,12 @@
 					</li>
 					<li class="nav-item">
 						<a class="nav-link" href="#contact">CONTACT</a>
+					</li>
+					<li class="nav-item">
+						<button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="Open command palette">
+							<i class="fa-solid fa-terminal" aria-hidden="true"></i>
+							<kbd>Ctrl K</kbd>
+						</button>
 					</li>
 				</ul>
 			</div>
@@ -220,7 +230,7 @@
 					<!-- Image -->
 					<div class="about-image-wrapper">
 						<div class="about-image">
-							<img src="./images/subbu1.png" alt="Subramanya K S" width="200" height="200" loading="lazy">
+							<img src="./images/subbu.webp" alt="Subramanya K S" loading="lazy">
 						</div>
 						<!-- Decorative element -->
 						<div class="image-decoration"></div>
@@ -416,7 +426,7 @@
 							<div class="project-category">MOBILE APPLICATION</div>
 						</div>
 						<div class="project-content">
-							<div class="project-number">02</div>
+							<div class="project-number">01</div>
 							<h3>Arivu AI</h3>
 							<p>
 								An offline-first mobile AI assistant powered by on-device GGUF inference via embedded llama.cpp.
@@ -435,6 +445,9 @@
 									<span>GitHub</span>
 									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
 								</a>
+								<button type="button" class="case-study-btn" data-case-study="arivu">
+									Case Study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+								</button>
 							</div>
 						</div>
 					</article>
@@ -444,7 +457,7 @@
 							<div class="project-category">AI APPLICATION</div>
 						</div>
 						<div class="project-content">
-							<div class="project-number">01</div>
+							<div class="project-number">02</div>
 							<h3>Gemini SQL Interface</h3>
 							<p>
 								A compact, production-minded Streamlit application that converts natural-language questions
@@ -463,6 +476,9 @@
 									<span>GitHub</span>
 									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
 								</a>
+								<button type="button" class="case-study-btn" data-case-study="gemini-sql">
+									Case Study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+								</button>
 							</div>
 						</div>
 					</article>
@@ -490,6 +506,9 @@
 									<span>GitHub</span>
 									<span class="link-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
 								</a>
+								<button type="button" class="case-study-btn" data-case-study="phrasepic">
+									Case Study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+								</button>
 							</div>
 						</div>
 					</article>
@@ -516,7 +535,7 @@
 								common frontend and networking workflows.
 							</p>
 						</div>
-						<a href="https://www.npmjs.com/~subramanyaks" target="_blank" rel="noopener noreferrer"
+						<a href="https://subramanyaks.github.io/npm-packages-docs" target="_blank" rel="noopener noreferrer"
 							class="view-all-link">
 							View all packages
 							<span>↗</span>
@@ -532,6 +551,14 @@
 							<span>React</span>
 							<span>TypeScript</span>
 							<span>UI Component</span>
+						</div>
+						<div class="npm-install-bar">
+							<code><span class="prompt">$</span>npm i reactjs-toggleswitch</code>
+							<button type="button" class="npm-copy-btn" data-copy="npm i reactjs-toggleswitch"
+								aria-label="Copy npm install command for reactjs-toggleswitch">
+								<i class="fa-regular fa-copy" aria-hidden="true"></i>
+								<span>Copy</span>
+							</button>
 						</div>
 						<div class="package-actions">
 							<a href="https://www.npmjs.com/package/reactjs-toggleswitch"
@@ -555,6 +582,14 @@
 							<span>TypeScript</span>
 							<span>Fetch API</span>
 							<span>Zero Dependencies</span>
+						</div>
+						<div class="npm-install-bar">
+							<code><span class="prompt">$</span>npm i fetch-retry-logic</code>
+							<button type="button" class="npm-copy-btn" data-copy="npm i fetch-retry-logic"
+								aria-label="Copy npm install command for fetch-retry-logic">
+								<i class="fa-regular fa-copy" aria-hidden="true"></i>
+								<span>Copy</span>
+							</button>
 						</div>
 						<div class="package-actions">
 							<a href="https://www.npmjs.com/package/fetch-retry-logic"
@@ -711,9 +746,75 @@
 	</footer>
 	<!--==================================== END OF FOOTER SECTION =======================================================================-->
 
-	<!-- Vanilla JS: Mobile Nav, Scroll Reveal, Scrollspy & Copy Email -->
+	<!-- Case Study Modal -->
+	<div id="caseModalBackdrop" class="overlay-backdrop" role="dialog" aria-modal="true"
+		aria-labelledby="caseModalTitle" aria-hidden="true">
+		<div class="case-modal">
+			<div class="case-modal-header">
+				<div>
+					<span id="caseModalBadge" class="case-modal-badge"></span>
+					<h2 id="caseModalTitle"></h2>
+				</div>
+				<button type="button" id="caseModalClose" class="modal-close-btn" aria-label="Close case study">
+					<i class="fa-solid fa-xmark" aria-hidden="true"></i>
+				</button>
+			</div>
+			<div class="case-modal-section">
+				<h3>Problem &amp; Goal</h3>
+				<p id="caseModalProblem"></p>
+			</div>
+			<div class="case-modal-section">
+				<h3>Architecture &amp; Engineering Highlights</h3>
+				<ul id="caseModalHighlights" class="case-modal-list"></ul>
+			</div>
+			<div class="case-modal-section">
+				<h3>Tech Stack</h3>
+				<div id="caseModalTech" class="project-tech"></div>
+			</div>
+			<div class="case-modal-footer">
+				<a id="caseModalGithub" href="#" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary">
+					View Source on GitHub
+					<span>↗</span>
+				</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- Command Palette (Ctrl+K / Cmd+K) -->
+	<div id="cmdBackdrop" class="overlay-backdrop cmd-backdrop" role="dialog" aria-modal="true"
+		aria-label="Command palette" aria-hidden="true">
+		<div class="cmd-palette">
+			<div class="cmd-input-wrap">
+				<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+				<input type="text" id="cmdInput" class="cmd-input" placeholder="Type a command or search..."
+					autocomplete="off" aria-label="Search commands">
+			</div>
+			<ul id="cmdList" class="cmd-list" role="listbox"></ul>
+			<div class="cmd-footer">
+				<span>↑↓ Navigate &middot; ↵ Select</span>
+				<span>Esc to close</span>
+			</div>
+		</div>
+	</div>
+
+	<!-- Vanilla JS: Mobile Nav, Scroll Reveal, Scrollspy, Clipboard, Case Studies & Command Palette -->
 	<script>
 		document.addEventListener("DOMContentLoaded", function () {
+			async function copyToClipboard(text) {
+				try {
+					await navigator.clipboard.writeText(text);
+				} catch {
+					const temp = document.createElement("textarea");
+					temp.value = text;
+					temp.style.position = "fixed";
+					temp.style.opacity = "0";
+					document.body.appendChild(temp);
+					temp.select();
+					document.execCommand("copy");
+					document.body.removeChild(temp);
+				}
+			}
+
 			// 1. Mobile Navigation Toggle
 			const navToggle = document.getElementById("navToggle");
 			const navMenu = document.getElementById("collapsibleNavbar");
@@ -734,14 +835,7 @@
 					const icon = navToggle.querySelector("i");
 					if (icon) icon.className = isOpen ? "fa-solid fa-xmark" : "fa-solid fa-bars";
 				});
-
 				navLinks.forEach((link) => link.addEventListener("click", closeMenu));
-
-				document.addEventListener("keydown", (e) => {
-					if (e.key === "Escape" && navMenu.classList.contains("open")) {
-						closeMenu();
-					}
-				});
 			}
 
 			// 2. Scroll Reveal
@@ -794,23 +888,10 @@
 				let resetTimer = null;
 
 				copyBtn.addEventListener("click", async () => {
-					try {
-						await navigator.clipboard.writeText(email);
-					} catch {
-						const temp = document.createElement("textarea");
-						temp.value = email;
-						temp.style.position = "fixed";
-						temp.style.opacity = "0";
-						document.body.appendChild(temp);
-						temp.select();
-						document.execCommand("copy");
-						document.body.removeChild(temp);
-					}
-
+					await copyToClipboard(email);
 					copyBtn.classList.add("copied");
 					icon.className = "fa-solid fa-check";
 					label.textContent = "Copied!";
-
 					clearTimeout(resetTimer);
 					resetTimer = setTimeout(() => {
 						copyBtn.classList.remove("copied");
@@ -819,6 +900,304 @@
 					}, 2000);
 				});
 			}
+
+			// 5. Copy NPM Install Command buttons
+			document.querySelectorAll(".npm-copy-btn").forEach((btn) => {
+				const cmd = btn.getAttribute("data-copy");
+				const icon = btn.querySelector("i");
+				const label = btn.querySelector("span");
+				let timer = null;
+
+				btn.addEventListener("click", async () => {
+					await copyToClipboard(cmd);
+					btn.classList.add("copied");
+					icon.className = "fa-solid fa-check";
+					label.textContent = "Copied!";
+					clearTimeout(timer);
+					timer = setTimeout(() => {
+						btn.classList.remove("copied");
+						icon.className = "fa-regular fa-copy";
+						label.textContent = "Copy";
+					}, 2000);
+				});
+			});
+
+			// 6. Project Case Study Modal
+			const CASE_STUDIES = {
+				arivu: {
+					category: "MOBILE APPLICATION · ON-DEVICE AI",
+					title: "Arivu AI",
+					problem:
+						"Most mobile AI assistants require constant internet connectivity, cloud API keys, and send private voice/chat data to remote servers. Arivu AI was built to deliver a private, offline-first assistant that runs directly on mobile hardware.",
+					highlights: [
+						"Embedded llama.cpp inside Flutter to run quantized GGUF language models locally on-device with zero network dependency.",
+						"Implemented full-duplex voice interaction combining on-device speech-to-text (STT) and text-to-speech (TTS).",
+						"Built an offline function-calling layer bridging LLM outputs to native device tools: alarms, reminders, battery diagnostics, and flashlight.",
+						"Structured predictable reactive state with Riverpod and persisted conversation history locally in SQLite."
+					],
+					tech: ["Flutter", "Dart", "llama.cpp", "GGUF", "Riverpod", "SQLite"],
+					github: "https://github.com/SubramanyaKS/ArivuAI"
+				},
+				"gemini-sql": {
+					category: "AI APPLICATION · NATURAL LANGUAGE TO SQL",
+					title: "Gemini SQL Interface",
+					problem:
+						"Non-technical stakeholders often depend on engineers to write ad-hoc SQL queries. This tool converts plain-English questions into validated SQL while protecting the database from destructive statements.",
+					highlights: [
+						"Uses Google's Gemini API with schema-aware prompting to translate natural-language questions into accurate relational SQL.",
+						"Enforces safe, read-mostly query execution guardrails before running generated SQL against the database.",
+						"Clean Streamlit UI displaying both the generated SQL query and tabular query results for transparency and quick verification."
+					],
+					tech: ["Python", "Streamlit", "Gemini API", "SQL"],
+					github: "https://github.com/SubramanyaKS/gemini-sql-interface"
+				},
+				phrasepic: {
+					category: "WEB APPLICATION · GENERATIVE AI",
+					title: "PhrasePic",
+					problem:
+						"Creating custom visual assets from text prompts typically requires heavy local GPUs or complex model setups. PhrasePic provides a fast web interface for prompt-to-image generation.",
+					highlights: [
+						"Built with Next.js for fast server-backed API routes that securely proxy inference requests without exposing API credentials.",
+						"Integrated Stability AI's Stable Diffusion model hosted via Hugging Face Inference API.",
+						"Connected Supabase for user state and application persistence."
+					],
+					tech: ["Next.js", "React", "HuggingFace API", "Stable Diffusion", "Supabase"],
+					github: "https://github.com/SubramanyaKS/PhrasePic"
+				}
+			};
+
+			const modalBackdrop = document.getElementById("caseModalBackdrop");
+			const modalClose = document.getElementById("caseModalClose");
+			const modalBadge = document.getElementById("caseModalBadge");
+			const modalTitle = document.getElementById("caseModalTitle");
+			const modalProblem = document.getElementById("caseModalProblem");
+			const modalHighlights = document.getElementById("caseModalHighlights");
+			const modalTech = document.getElementById("caseModalTech");
+			const modalGithub = document.getElementById("caseModalGithub");
+			let lastFocused = null;
+
+			function openCaseStudy(key) {
+				const data = CASE_STUDIES[key];
+				if (!data || !modalBackdrop) return;
+				lastFocused = document.activeElement;
+
+				modalBadge.textContent = data.category;
+				modalTitle.textContent = data.title;
+				modalProblem.textContent = data.problem;
+
+				modalHighlights.replaceChildren();
+				data.highlights.forEach((item) => {
+					const li = document.createElement("li");
+					li.textContent = item;
+					modalHighlights.appendChild(li);
+				});
+
+				modalTech.replaceChildren();
+				data.tech.forEach((t) => {
+					const span = document.createElement("span");
+					span.textContent = t;
+					modalTech.appendChild(span);
+				});
+
+				modalGithub.href = data.github;
+				modalBackdrop.classList.add("open");
+				modalBackdrop.setAttribute("aria-hidden", "false");
+				document.body.style.overflow = "hidden";
+				modalClose.focus();
+			}
+
+			function closeCaseStudy() {
+				if (!modalBackdrop || !modalBackdrop.classList.contains("open")) return;
+				modalBackdrop.classList.remove("open");
+				modalBackdrop.setAttribute("aria-hidden", "true");
+				document.body.style.overflow = "";
+				if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
+			}
+
+			document.querySelectorAll("[data-case-study]").forEach((btn) => {
+				btn.addEventListener("click", () => openCaseStudy(btn.getAttribute("data-case-study")));
+			});
+
+			if (modalClose) modalClose.addEventListener("click", closeCaseStudy);
+			if (modalBackdrop) {
+				modalBackdrop.addEventListener("click", (e) => {
+					if (e.target === modalBackdrop) closeCaseStudy();
+				});
+			}
+
+			// 7. Command Palette (Ctrl+K / Cmd+K)
+			const cmdTrigger = document.getElementById("cmdTrigger");
+			const cmdBackdrop = document.getElementById("cmdBackdrop");
+			const cmdInput = document.getElementById("cmdInput");
+			const cmdList = document.getElementById("cmdList");
+			let selectedIndex = 0;
+
+			if (cmdTrigger && /Mac|iPhone|iPad/i.test(navigator.platform || "")) {
+				const kbd = cmdTrigger.querySelector("kbd");
+				if (kbd) kbd.textContent = "⌘ K";
+			}
+
+			const COMMANDS = [
+				{ label: "Go to Home", tag: "Section", icon: "fa-solid fa-house", action: () => (location.hash = "#home") },
+				{ label: "Go to About", tag: "Section", icon: "fa-solid fa-user", action: () => (location.hash = "#about") },
+				{ label: "Go to Experience", tag: "Section", icon: "fa-solid fa-briefcase", action: () => (location.hash = "#experience") },
+				{ label: "Go to Projects", tag: "Section", icon: "fa-solid fa-code", action: () => (location.hash = "#projects") },
+				{ label: "Go to Packages", tag: "Section", icon: "fa-brands fa-npm", action: () => (location.hash = "#packages") },
+				{ label: "Go to Skills", tag: "Section", icon: "fa-solid fa-layer-group", action: () => (location.hash = "#skill") },
+				{ label: "Go to Contact", tag: "Section", icon: "fa-solid fa-envelope", action: () => (location.hash = "#contact") },
+				{ label: "Case Study: Arivu AI", tag: "Project", icon: "fa-solid fa-mobile-screen", action: () => openCaseStudy("arivu") },
+				{ label: "Case Study: Gemini SQL Interface", tag: "Project", icon: "fa-solid fa-database", action: () => openCaseStudy("gemini-sql") },
+				{ label: "Case Study: PhrasePic", tag: "Project", icon: "fa-solid fa-image", action: () => openCaseStudy("phrasepic") },
+				{
+					label: "Copy Email Address",
+					tag: "Action",
+					icon: "fa-regular fa-copy",
+					action: () => copyToClipboard("subramanyaks2205@gmail.com")
+				},
+				{
+					label: "Download Resume",
+					tag: "Link",
+					icon: "fa-solid fa-file-arrow-down",
+					action: () => window.open("https://drive.google.com/file/d/15V_I5zW-iQ8eYWvtQEmi6sZ-6DgWGvya/view?usp=sharing", "_blank", "noopener,noreferrer")
+				},
+				{
+					label: "Open GitHub Profile",
+					tag: "Link",
+					icon: "fa-brands fa-github",
+					action: () => window.open("https://github.com/SubramanyaKS", "_blank", "noopener,noreferrer")
+				},
+				{
+					label: "Open LinkedIn Profile",
+					tag: "Link",
+					icon: "fa-brands fa-linkedin-in",
+					action: () => window.open("https://www.linkedin.com/in/subramanya-k-s-b74a92204/", "_blank", "noopener,noreferrer")
+				}
+			];
+
+			function getFilteredCommands() {
+				const q = (cmdInput ? cmdInput.value : "").trim().toLowerCase();
+				if (!q) return COMMANDS;
+				return COMMANDS.filter((c) => c.label.toLowerCase().includes(q) || c.tag.toLowerCase().includes(q));
+			}
+
+			function renderCommands() {
+				const items = getFilteredCommands();
+				cmdList.replaceChildren();
+				if (!items.length) {
+					const emptyLi = document.createElement("li");
+					emptyLi.className = "cmd-empty";
+					emptyLi.textContent = "No matching commands found.";
+					cmdList.appendChild(emptyLi);
+					return;
+				}
+				if (selectedIndex >= items.length) selectedIndex = 0;
+
+				items.forEach((cmd, idx) => {
+					const li = document.createElement("li");
+					li.className = "cmd-item" + (idx === selectedIndex ? " selected" : "");
+					li.setAttribute("role", "option");
+					li.setAttribute("aria-selected", String(idx === selectedIndex));
+
+					const left = document.createElement("span");
+					left.className = "cmd-item-left";
+					const iconEl = document.createElement("i");
+					iconEl.className = cmd.icon;
+					iconEl.setAttribute("aria-hidden", "true");
+					const textEl = document.createElement("span");
+					textEl.textContent = cmd.label;
+					left.append(iconEl, textEl);
+
+					const tagEl = document.createElement("span");
+					tagEl.className = "cmd-item-tag";
+					tagEl.textContent = cmd.tag;
+
+					li.append(left, tagEl);
+					li.addEventListener("click", () => {
+						closeCommandPalette();
+						cmd.action();
+					});
+					li.addEventListener("mouseenter", () => {
+						selectedIndex = idx;
+						renderCommands();
+					});
+					cmdList.appendChild(li);
+				});
+			}
+
+			function openCommandPalette() {
+				if (!cmdBackdrop) return;
+				closeMenu();
+				closeCaseStudy();
+				lastFocused = document.activeElement;
+				cmdInput.value = "";
+				selectedIndex = 0;
+				renderCommands();
+				cmdBackdrop.classList.add("open");
+				cmdBackdrop.setAttribute("aria-hidden", "false");
+				document.body.style.overflow = "hidden";
+				cmdInput.focus();
+			}
+
+			function closeCommandPalette() {
+				if (!cmdBackdrop || !cmdBackdrop.classList.contains("open")) return;
+				cmdBackdrop.classList.remove("open");
+				cmdBackdrop.setAttribute("aria-hidden", "true");
+				document.body.style.overflow = "";
+				if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
+			}
+
+			if (cmdTrigger) cmdTrigger.addEventListener("click", openCommandPalette);
+			if (cmdBackdrop) {
+				cmdBackdrop.addEventListener("click", (e) => {
+					if (e.target === cmdBackdrop) closeCommandPalette();
+				});
+			}
+			if (cmdInput) {
+				cmdInput.addEventListener("input", () => {
+					selectedIndex = 0;
+					renderCommands();
+				});
+			}
+
+			document.addEventListener("keydown", (e) => {
+				if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+					e.preventDefault();
+					if (cmdBackdrop.classList.contains("open")) {
+						closeCommandPalette();
+					} else {
+						openCommandPalette();
+					}
+					return;
+				}
+
+				if (e.key === "Escape") {
+					if (cmdBackdrop && cmdBackdrop.classList.contains("open")) closeCommandPalette();
+					else if (modalBackdrop && modalBackdrop.classList.contains("open")) closeCaseStudy();
+					else if (navMenu && navMenu.classList.contains("open")) closeMenu();
+					return;
+				}
+
+				if (cmdBackdrop && cmdBackdrop.classList.contains("open")) {
+					const items = getFilteredCommands();
+					if (!items.length) return;
+					if (e.key === "ArrowDown") {
+						e.preventDefault();
+						selectedIndex = (selectedIndex + 1) % items.length;
+						renderCommands();
+					} else if (e.key === "ArrowUp") {
+						e.preventDefault();
+						selectedIndex = (selectedIndex - 1 + items.length) % items.length;
+						renderCommands();
+					} else if (e.key === "Enter") {
+						e.preventDefault();
+						const chosen = items[selectedIndex];
+						if (chosen) {
+							closeCommandPalette();
+							chosen.action();
+						}
+					}
+				}
+			});
 		});
 	</script>
 </body>

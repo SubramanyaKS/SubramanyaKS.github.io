@@ -64,8 +64,8 @@
     z-index: 2;
     overflow: hidden;
     border-radius: 24px;
-    background: #111316;
-    border: 1px solid #24272d;
+    background: #061d35;
+    border: 1px solid rgba(148, 163, 184, 0.2);
 }
 
 .about-image img {
@@ -101,8 +101,8 @@
     align-items: center;
     gap: 12px;
     padding: 14px 18px;
-    background: rgba(17, 19, 22, 0.95);
-    border: 1px solid #292d34;
+    background: rgba(6, 29, 53, 0.94);
+    border: 1px solid rgba(148, 163, 184, 0.22);
     border-radius: 12px;
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
     backdrop-filter: blur(10px);
@@ -126,7 +126,7 @@
 .about-badge small {
     display: block;
     margin-top: 3px;
-    color: #7d8490;
+    color: #94a3b8;
     font-size: 11px;
 }
 
@@ -195,7 +195,7 @@
 
 .highlight-item p {
     margin: 0;
-    color: #777f8c;
+    color: #94a3b8;
     font-size: 12px;
 }
 
